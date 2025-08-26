@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Riviera Pizzeria</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #fff8f0;
+      color: #333;
+    }
+    header {
+      background: linear-gradient(45deg, #d62828, #f77f00);
+      color: white;
+      text-align: center;
+      padding: 40px 20px;
+      font-size: 1.2rem;
+    }
+    nav {
+      background: #f77f00;
+      text-align: center;
+      padding: 12px;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 20px;
+      font-weight: bold;
+      font-size: 1rem;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    section {
+      max-width: 900px;
+      margin: 30px auto;
+      padding: 20px;
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+    h2 {
+      color: #d62828;
+      border-bottom: 2px solid #f77f00;
+      padding-bottom: 5px;
+      margin-bottom: 15px;
+      text-align: center;
+    }
+
+    .item {
+      display: flex;
+      justify-content: space-between;
+      padding: 10px 0;
+      border-bottom: 1px solid #ddd;
+    }
+    .item:last-child {
+      border-bottom: none;
+    }
+    .item span:first-child {
+      font-weight: bold;
+    }
+    .item span:last-child {
+      color: #d62828;
+      font-weight: bold;
+    }
+
+    /* 🔹 Grids para columnas */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+      gap: 20px;
+    }
+
+    footer {
+      text-align: center;
+      background: #d62828;
+      color: white;
+      padding: 15px;
+      margin-top: 30px;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Riviera Pizzeria</h1>
+    <p>¡Las mejores pizzas, batidos, helados, postres y pastas!</p>
+  </header>
+
+  <!-- 🔹 PIZZAS -->
+  <section id="pizzas">
+    <h2>🍕 Menú de Pizzas</h2>
+    <div class="grid">
+      <!-- Pizzas Regulares -->
+      <div>
+        <h3 style="text-align:center; color:#f77f00;">Pizzas Regulares</h3>
+        <div class="item"><span>Pizza Queso</span><span>$7.00</span></div>
+        <div class="item"><span>Pizza Jamón</span><span>$9.00</span></div>
+        <div class="item"><span>Pizza Bacon</span><span>$9.00</span></div>
+        <div class="item"><span>Pizza Chorizo</span><span>$9.00</span></div>
+        <div class="item"><span>Pizza Peperoni</span><span>$9.00</span></div>
+        <div class="item"><span>Pizza Hawaiana</span><span>$11.00</span></div>
+        <div class="item"><span>Pizza Supreme</span><span>$12.00</span></div>
+        <div class="item"><span>Pizza Camaron</span><span>$12.00</span></div>
+        <div class="item"><span>Pizza Tuna</span><span>$11.00</span></div>
+        <div class="item"><span>Pizza Vegetales</span><span>$10.00</span></div>
+      </div>
+      <!-- Pizzas Grandes -->
+      <div>
+        <h3 style="text-align:center; color:#f77f00;">Pizzas Grandes</h3>
+        <div class="item"><span>Pizza Queso</span><span>$15.00</span></div>
+        <div class="item"><span>Pizza Jamón</span><span>$18.00</span></div>
+        <div class="item"><span>Pizza Bacon</span><span>$18.00</span></div>
+        <div class="item"><span>Pizza Chorizo</span><span>$18.00</span></div>
+        <div class="item"><span>Pizza Peperoni</span><span>$18.00</span></div>
+        <div class="item"><span>Pizza Hawaiana</span><span>$21.00</span></div>
+        <div class="item"><span>Pizza Supreme</span><span>$24.00</span></div>
+        <div class="item"><span>Pizza Camaron</span><span>$25.00</span></div>
+        <div class="item"><span>Pizza Tuna</span><span>$23.00</span></div>
+        <div class="item"><span>Pizza Vegetales</span><span>$21.00</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 🔹 BATIDOS & HELADOS -->
+  <section id="batidos-helados">
+    <h2>🍨 Batidos & Helados</h2>
+    <div class="grid">
+      <!-- Batidos -->
+      <div>
+        <h3 style="text-align:center; color:#f77f00;">Batidos de Helado</h3>
+        <div class="item"><span>Batido de Chocolate</span><span>$5.00</span></div>
+        <div class="item"><span>Batido de Vainilla</span><span>$5.00</span></div>
+        <div class="item"><span>Batido de Mantecado</span><span>$5.00</span></div>
+        <div class="item"><span>Batido de Fresa</span><span>$5.00</span></div>
+        <div class="item"><span>Batido de Guayaba</span><span>$5.00</span></div>
+        <div class="item"><span>Batido de Mamey</span><span>$5.00</span></div>
+        <div class="item"><span>Batido de Mango</span><span>$5.00</span></div>
+        <div class="item"><span>Batido de Naranja Piña</span><span>$5.00</span></div>
+        <div class="item"><span>Batido de Dulce Leche</span><span>$5.00</span></div>
+        <div class="item"><span>Batido de Coco</span><span>$5.00</span></div>
+      </div>
+      <!-- Helados -->
+      <div>
+        <h3 style="text-align:center; color:#f77f00;">Helados</h3>
+        <div class="item"><span>Helado de Chocolate</span><span>$3.00</span></div>
+        <div class="item"><span>Helado de Vainilla</span><span>$3.00</span></div>
+        <div class="item"><span>Helado de Mantecado</span><span>$3.00</span></div>
+        <div class="item"><span>Helado de Fresa</span><span>$3.00</span></div>
+        <div class="item"><span>Helado de Guayaba</span><span>$3.00</span></div>
+        <div class="item"><span>Helado de Mamey</span><span>$3.00</span></div>
+        <div class="item"><span>Helado de Mango</span><span>$3.00</span></div>
+        <div class="item"><span>Helado de Naranga Piña</span><span>$3.00</span></div>
+        <div class="item"><span>Helado de Dulce Leche</span><span>$3.00</span></div>
+        <div class="item"><span>Helado de Coco</span><span>$3.00</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 🔹 POSTRES & PASTAS -->
+  <section id="postres-pastas">
+    <h2>🍰 Sides & Pastas</h2>
+    <div class="grid">
+      <!-- Sides -->
+      <div>
+        <h3 style="text-align:center; color:#f77f00;">Sides</h3>
+        <div class="item"><span>Alas de Pollo</span><span>$9.95</span></div>
+        <div class="item"><span>Pan de Ajo</span><span>$6.00</span></div>
+        <div class="item"><span>Pan de Queso</span><span>$5.00</span></div>
+        <div class="item"><span>Flan Regular</span><span>$3.00</span></div>
+      </div>
+      <!-- Pastas -->
+      <div>
+        <h3 style="text-align:center; color:#f77f00;">Pastas</h3>
+        <div class="item"><span>Espaguetis Regular</span><span>$7.00</span></div>
+        <div class="item"><span>Espaguetis Jamon</span><span>$9.00</span></div>
+        <div class="item"><span>Espaguetis Chorizo</span><span>$9.00</span></div>
+        <div class="item"><span>Espaguetis Camaron</span><span>$12.00</span></div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>📞 305-603-7477 | 📍 1595 W Okeechobee Rd, Hialeah, FL 33010</p>
+    <p>&copy; 2025 Riviera Pizzeria</p>
+  </footer>
+</body>
+</html>
